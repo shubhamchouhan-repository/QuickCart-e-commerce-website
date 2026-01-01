@@ -1,0 +1,178 @@
+/* ========== GLOBAL STYLES ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* ========== NAVIGATION BAR ========== */
+nav {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 15px 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Logo Section */
+#logo a {
+    text-decoration: none;
+    color: black;
+}
+
+#logo strong:first-child {
+    color: orange;
+}
+
+/* Nav Links */
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Layout of nav items */
+#home, #aboutus, #cart {
+    margin: 0 15px;
+}
+
+/* ========== SEARCH BOX ========== */
+#searchBox {
+    display: flex;
+    align-items: center;
+    background-color: #f0f0f0;
+    border-radius: 25px;
+    padding: 8px 15px;
+    width: 500px;
+    transition: all 0.3s ease;
+}
+
+#searchBox:hover {
+    background-color: #e8e8e8;
+}
+
+#searchBox i {
+    color: #888;
+    margin-right: 10px;
+}
+
+#searchProduct {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    font-size: 14px;
+}
+
+/* ========== CART ICON ========== */
+#cart i {
+    font-size: 22px;
+    color: #333;
+    transition: color 0.3s;
+}
+
+#cart i:hover {
+    color: orange;
+}
+
+
+/* ========== PRODUCT CONTAINER ========== */
+#containerBox {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 40px 60px;
+}
+
+
+/*  product cards */
+#container {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px;
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+#container:hover {
+    transform: translateY(-5px);
+}
+
+#container img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+#container h2 {
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+#container h4 {
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+#container p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* ========== VIEWMORE BUTTON ========== */
+#container button {
+    display: block;            
+    margin: 10px auto;           
+    height: 35px;
+    width: 120px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#container button:hover {
+    background-color: #ff7b00;
+    transform: translateY(-2px); /* Nice subtle hover lift */
+}
+
+
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    #searchBox {
+        width: 90%;
+    }
+
+    #containerBox {
+        padding: 20px;
+        gap: 15px;
+    }
+}

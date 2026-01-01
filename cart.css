@@ -1,0 +1,194 @@
+/* ========== GLOBAL STYLES ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+    color: #333;
+    min-height: 100vh;
+}
+
+#container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ========== NAVIGATION BAR ========== */
+nav {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 15px 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    margin-bottom: 10px;
+}
+
+#logo a {
+    text-decoration: none;
+    color: black;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+#cart i {
+    font-size: 22px;
+    color: #333;
+    transition: color 0.3s;
+}
+
+#cart i:hover {
+    color: orange;
+}
+
+/* ========== CART CONTENT ========== */
+#cartContent {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+/* Individual product in the cart */
+#mainCart {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+#mainCart:hover {
+    transform: translateY(-4px);
+}
+
+/* Product Image */
+#mainCart img {
+    width: 160px;
+    height: 160px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Product Details */
+#fordetailscart {
+    flex: 1;
+}
+
+#fordetailscart h3 {
+    font-size: 18px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+#fordetailscart p, 
+#fordetailscart h4 {
+    font-size: 14px;
+    color: #555;
+    margin: 3px 0;
+}
+
+/* Stock Info */
+#forStock {
+    color: #27ae60;
+    font-weight: 600;
+}
+
+/* Remove Button */
+#forbtnn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#forbtnn button {
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#forbtnn button:hover {
+    background-color: #ff7b00;
+    transform: scale(1.05);
+}
+
+/* ========== EMPTY CART MESSAGE ========== */
+#cartContent p {
+    font-size: 18px;
+    text-align: center;
+    color: #444;
+}
+
+#cartContent p span a {
+    color: orange;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#cartContent p span a:hover {
+    text-decoration: underline;
+}
+
+/* ========== TOTAL PRICE SECTION ========== */
+#totalPrice {
+    text-align: right;
+    border-top: 2px solid #eee;
+    padding-top: 20px;
+}
+
+#forTotalprice {
+    font-size: 22px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+    #mainCart {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #mainCart img {
+        width: 200px;
+        height: 200px;
+    }
+
+    #forbtnn {
+        margin-top: 10px;
+    }
+
+    #totalPrice {
+        text-align: center;
+    }
+}

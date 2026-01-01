@@ -1,0 +1,217 @@
+/* ========== GLOBAL STYLES ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* ========== NAVIGATION BAR ========== */
+nav {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 15px 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#logo a {
+    text-decoration: none;
+    color: black;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+#cart i {
+    font-size: 22px;
+    color: #333;
+    transition: color 0.3s;
+}
+
+#cart i:hover {
+    color: orange;
+}
+
+/* ========== MAIN CONTAINER ========== */
+#productDetails {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ========== PRODUCT LAYOUT ========== */
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+/* ========== PRODUCT IMAGE ========== */
+#container img {
+    width: 350px;
+    height: 350px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+#container img:hover {
+    transform: scale(1.05);
+}
+
+/* ========== PRODUCT INFO ========== */
+#info {
+    flex: 1;
+    padding: 10px;
+}
+
+#info h2 {
+    font-size: 26px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+#info p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Highlighted price */
+#info strong {
+    font-size: 20px;
+}
+
+/* ========== BUTTON STYLES ========== */
+#info div {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+#btn1, #btn2 {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Add to Cart Button */
+#btn1 {
+    background-color: orange;
+    color: white;
+}
+
+#btn1:hover {
+    background-color: #ff7b00;
+    transform: translateY(-2px);
+}
+
+/* Back to Home Button */
+#btn2 {
+    background-color: transparent;
+    color: #333;
+    border: 2px solid orange;
+}
+
+#btn2:hover {
+    background-color: orange;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ========== REVIEWS SECTION ========== */
+#review {
+    margin-top: 40px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+}
+
+#review h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+#review hr {
+    margin: 15px 0;
+    border: 0;
+    border-top: 1px solid #ddd;
+}
+
+/* Individual Review Elements */
+#ratings {
+    font-size: 20px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+#comment {
+    font-style: italic;
+    text-align: center;
+    color: #555;
+}
+
+#name {
+    text-align: right;
+    color: #777;
+    font-size: 13px;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+    #container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #container img {
+        width: 90%;
+        height: auto;
+    }
+
+    #info div {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #btn1, #btn2 {
+        width: 80%;
+    }
+
+    #review {
+        padding: 15px;
+    }
+}
